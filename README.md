@@ -21,4 +21,4 @@ I enjoy building systems that solve practical problems, and I am especially inte
 Open to internships and entry-level software engineering, backend, or DevOps roles based in Umeå/Sweden or remotely.
 
 Email: branmq@icloud.com
-LinkedIn: [Here]{www.linkedin.com/in/branquanne}
+LinkedIn: www.linkedin.com/in/branquanne
