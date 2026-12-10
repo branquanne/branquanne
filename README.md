@@ -14,7 +14,7 @@ I enjoy building systems that solve practical problems, and I am especially inte
 
 ## Technologies
 
-**Languages:** Java, Python, C, Lua
+**Languages:** Java, Python, C, Lua           
 **Backend and data:** Flask, PostgreSQL, SQL, Maven  
 **Tools:** Git, Linux, JUNIT, Jupyter
 
